@@ -67,7 +67,9 @@ This page explores customer registrations, UK regional distribution, customers w
 - **785 of 800** customers appear in the transaction table.
 - Registrations by account-created year are 211 (2023), 212 (2024), 210 (2025), and 167 (2026 through September 12).
 
-The lower 2026 annual total does not indicate a registration decline: 2026 is incomplete. A like-for-like comparison through September 12 shows **167 registrations in 2026 versus 137 in 2025**, an increase of **21.9%**.
+The lower 2026 annual total does not indicate a registration decline: 2026 is incomplete. A like-for-like comparison through September 12 shows **167 registrations in 2026 versus 137 in 2025**, an increase of **21.9%**. Therefore, the available data does not show an actual decline through September 12.
+
+If a decline appears after the year is complete, possible explanations to investigate include reduced marketing or customer-acquisition activity, a change in the mix of acquisition channels, seasonal patterns or stronger competition, and friction in the registration process or changes in how registrations are captured. These are hypotheses, not findings: this dataset contains no campaign, channel, website-traffic, competitor, or registration-funnel data to confirm them.
 
 ## Key Finding: Mid-July Promotion Spike
 
